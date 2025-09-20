@@ -1,0 +1,104 @@
+<!-- Chatbot Page HTML -->
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Chatbot Assistant</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/assistant.css') }}">
+</head>
+<body>
+    <body>
+    <div class="chat-container">
+        <div class="chat-header">
+            <button class="mobile-menu-btn" onclick="toggleSidebar()">☰</button>
+            <img src="https://placehold.co/100x100" alt="Futuristic AI assistant robot with glowing blue eyes and metallic silver finish, standing against a gradient background" />
+            <div class="header-info">
+                <h2>AI Assistant</h2>
+                <p>24/7 Smart Assistant - Always Ready to Help</p>
+            </div>
+            <div class="status-indicators">
+                <div class="status-dot"></div>
+                <span class="status-text">Online</span>
+            </div>
+        </div>
+        
+        <div class="chat-main">
+            <div class="sidebar" id="sidebar">
+                <div class="feature-card">
+                    <div class="feature-icon">🤖</div>
+                    <h4>Natural Language Understanding</h4>
+                    <p>Advanced AI understands your questions and commands naturally</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🌐</div>
+                    <h4>Multi-language Support</h4>
+                    <p>Communicate in multiple languages including Hindi and English</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h4>Fast Response Time</h4>
+                    <p>Instant responses with minimal waiting time</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🔒</div>
+                    <h4>Secure & Private</h4>
+                    <p>Your conversations are encrypted and private</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h4>Smart Analytics</h4>
+                    <p>Real-time conversation insights and performance metrics</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">🔄</div>
+                    <h4>Easy Integration</h4>
+                    <p>Seamless integration with various platforms and services</p>
+                </div>
+            </div>
+            
+            <div class="chat-area">
+                <div class="chat-messages" id="messagesContainer">
+                    <div class="message bot-message">
+                        <p>नमस्ते! मैं आपका AI सहायक हूं। मैं आपकी कैसे मदद कर सकता हूं?</p>
+                        <p>Hello! I'm your AI assistant. How can I help you today?</p>
+                        <p>નમસ્તે! હું તમારો AI સહાયક છું. હું તમને કેવી રીતે મદદ કરી શકું?</p>
+                        <div class="quick-replies">
+                            <div class="quick-reply" onclick="sendQuickReply('What can you do?')">What can you do?</div>
+                            <div class="quick-reply" onclick="sendQuickReply('Tell me about yourself')">Tell me about yourself</div>
+                            <div class="quick-reply" onclick="sendQuickReply('Help with something specific')">Help with something</div>
+                        </div>
+                    </div>
+                    
+                    <div class="message user-message">
+                        <p>Hi, can you help me with some information?</p>
+                    </div>
+                    
+                   
+                </div>
+                
+                
+        <div class="chat-input-container">
+            <div class="chat-input-wrapper">
+               
+                <textarea class="chat-input" id="messageInput" placeholder="Type your message here..." rows="1" onkeypress="handleKeyPress(event)" oninput="autoResize(this)"></textarea>
+                <button class="send-button" onclick="sendMessage()">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </div>
+    
+    
+    <script src="{{ url_for('static', filename='js/assistant.js') }}"></script>
+    </body>
+        </html>
+        
